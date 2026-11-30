@@ -3,47 +3,53 @@
   "2026-11-27": 2,
   "2026-11-28": 1,
   "2026-11-29": 3,
-  "2026-11-30": 2
+  "2026-11-30": 3
  },
- "last_poll": "2026-11-30T09:34:00Z",
- "remaining": 440,
+ "last_poll": "2026-11-30T22:54:34Z",
+ "remaining": 439,
  "alerted": {},
  "snap": {
   "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "draftkings": {
     "h2h": {
-     "Carolina Panthers": 2.56,
+     "Carolina Panthers": 2.55,
      "Tampa Bay Buccaneers": 1.54
     }
    },
    "fanduel": {
     "h2h": {
-     "Carolina Panthers": 2.5,
+     "Carolina Panthers": 2.52,
+     "Tampa Bay Buccaneers": 1.56
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Carolina Panthers": 2.45,
      "Tampa Bay Buccaneers": 1.56
     }
    },
    "betonlineag": {
     "h2h": {
-     "Carolina Panthers": 2.65,
-     "Tampa Bay Buccaneers": 1.53
+     "Carolina Panthers": 2.61,
+     "Tampa Bay Buccaneers": 1.54
     }
    },
    "betmgm": {
     "h2h": {
      "Carolina Panthers": 2.55,
-     "Tampa Bay Buccaneers": 1.54
+     "Tampa Bay Buccaneers": 1.53
     }
    },
    "pinnacle": {
     "h2h": {
-     "Carolina Panthers": 2.69,
-     "Tampa Bay Buccaneers": 1.52
+     "Carolina Panthers": 2.6,
+     "Tampa Bay Buccaneers": 1.56
     }
    },
    "bovada": {
     "h2h": {
-     "Carolina Panthers": 2.67,
-     "Tampa Bay Buccaneers": 1.51
+     "Carolina Panthers": 2.58,
+     "Tampa Bay Buccaneers": 1.55
     }
    },
    "hardrockbet": {
@@ -54,5 +60,5 @@
    }
   }
  },
- "snap_ts": "2026-11-30T09:34:00Z"
+ "snap_ts": "2026-11-30T22:54:34Z"
 }
