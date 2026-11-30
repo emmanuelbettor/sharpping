@@ -3,62 +3,56 @@
   "2026-11-27": 2,
   "2026-11-28": 1,
   "2026-11-29": 3,
-  "2026-11-30": 1
+  "2026-11-30": 2
  },
- "last_poll": "2026-11-30T00:49:46Z",
- "remaining": 441,
+ "last_poll": "2026-11-30T09:34:00Z",
+ "remaining": 440,
  "alerted": {},
  "snap": {
-  "eaa993c3d62d6b5aeb6142cdd7862fd5": {
+  "2cdaecba7c0bff9b58a48a82e6ee17a7": {
    "draftkings": {
     "h2h": {
-     "Cleveland Browns": 1.38,
-     "Las Vegas Raiders": 3.19
+     "Carolina Panthers": 2.56,
+     "Tampa Bay Buccaneers": 1.54
     }
    },
    "fanduel": {
     "h2h": {
-     "Cleveland Browns": 1.39,
-     "Las Vegas Raiders": 3.1
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Cleveland Browns": 1.4,
-     "Las Vegas Raiders": 3.05
+     "Carolina Panthers": 2.5,
+     "Tampa Bay Buccaneers": 1.56
     }
    },
    "betonlineag": {
     "h2h": {
-     "Cleveland Browns": 1.33,
-     "Las Vegas Raiders": 3.45
+     "Carolina Panthers": 2.65,
+     "Tampa Bay Buccaneers": 1.53
     }
    },
    "betmgm": {
     "h2h": {
-     "Cleveland Browns": 1.36,
-     "Las Vegas Raiders": 3.25
+     "Carolina Panthers": 2.55,
+     "Tampa Bay Buccaneers": 1.54
     }
    },
    "pinnacle": {
     "h2h": {
-     "Cleveland Browns": 1.36,
-     "Las Vegas Raiders": 3.41
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Cleveland Browns": 1.36,
-     "Las Vegas Raiders": 3.25
+     "Carolina Panthers": 2.69,
+     "Tampa Bay Buccaneers": 1.52
     }
    },
    "bovada": {
     "h2h": {
-     "Cleveland Browns": 1.33,
-     "Las Vegas Raiders": 3.5
+     "Carolina Panthers": 2.67,
+     "Tampa Bay Buccaneers": 1.51
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Carolina Panthers": 2.6,
+     "Tampa Bay Buccaneers": 1.53
     }
    }
   }
  },
- "snap_ts": "2026-11-30T00:49:46Z"
+ "snap_ts": "2026-11-30T09:34:00Z"
 }
