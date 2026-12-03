@@ -1,62 +1,62 @@
 {
  "calls": {
-  "2026-11-29": 3,
-  "2026-11-30": 3
+  "2026-11-30": 3,
+  "2026-12-03": 1
  },
- "last_poll": "2026-11-30T22:54:34Z",
- "remaining": 439,
+ "last_poll": "2026-12-03T11:57:39Z",
+ "remaining": 499,
  "alerted": {},
  "snap": {
-  "2cdaecba7c0bff9b58a48a82e6ee17a7": {
+  "06e52a676b516186989e3b181a37c8a7": {
    "draftkings": {
     "h2h": {
-     "Carolina Panthers": 2.55,
-     "Tampa Bay Buccaneers": 1.54
+     "Kansas City Chiefs": 1.83,
+     "Los Angeles Rams": 2.02
     }
    },
    "fanduel": {
     "h2h": {
-     "Carolina Panthers": 2.52,
-     "Tampa Bay Buccaneers": 1.56
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Carolina Panthers": 2.45,
-     "Tampa Bay Buccaneers": 1.56
+     "Kansas City Chiefs": 1.79,
+     "Los Angeles Rams": 2.08
     }
    },
    "betonlineag": {
     "h2h": {
-     "Carolina Panthers": 2.61,
-     "Tampa Bay Buccaneers": 1.54
+     "Kansas City Chiefs": 1.82,
+     "Los Angeles Rams": 2.02
     }
    },
-   "betmgm": {
+   "betrivers": {
     "h2h": {
-     "Carolina Panthers": 2.55,
-     "Tampa Bay Buccaneers": 1.53
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Carolina Panthers": 2.6,
-     "Tampa Bay Buccaneers": 1.56
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Carolina Panthers": 2.58,
-     "Tampa Bay Buccaneers": 1.55
+     "Kansas City Chiefs": 1.79,
+     "Los Angeles Rams": 2.04
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Carolina Panthers": 2.6,
-     "Tampa Bay Buccaneers": 1.53
+     "Kansas City Chiefs": 1.8,
+     "Los Angeles Rams": 2.05
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Kansas City Chiefs": 1.82,
+     "Los Angeles Rams": 2.08
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Kansas City Chiefs": 1.8,
+     "Los Angeles Rams": 2.05
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Kansas City Chiefs": 1.8,
+     "Los Angeles Rams": 2.05
     }
    }
   }
  },
- "snap_ts": "2026-11-30T22:54:34Z"
+ "snap_ts": "2026-12-03T11:57:39Z"
 }
