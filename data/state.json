@@ -1,61 +1,562 @@
 {
  "calls": {
-  "2026-12-03": 1
+  "2026-12-03": 1,
+  "2026-12-05": 1
  },
- "last_poll": "2026-12-03T11:57:39Z",
- "remaining": 499,
+ "last_poll": "2026-12-05T21:46:23Z",
+ "remaining": 498,
  "alerted": {},
  "snap": {
-  "06e52a676b516186989e3b181a37c8a7": {
+  "c94419ba8fb818fc36a5b21b526aab75": {
    "draftkings": {
     "h2h": {
-     "Kansas City Chiefs": 1.83,
-     "Los Angeles Rams": 2.02
+     "Atlanta Falcons": 3.6,
+     "Detroit Lions": 1.31
     }
    },
    "fanduel": {
     "h2h": {
-     "Kansas City Chiefs": 1.79,
-     "Los Angeles Rams": 2.08
+     "Atlanta Falcons": 3.65,
+     "Detroit Lions": 1.3
     }
    },
    "betonlineag": {
     "h2h": {
-     "Kansas City Chiefs": 1.82,
-     "Los Angeles Rams": 2.02
+     "Atlanta Falcons": 3.63,
+     "Detroit Lions": 1.31
     }
    },
    "betrivers": {
     "h2h": {
-     "Kansas City Chiefs": 1.79,
-     "Los Angeles Rams": 2.04
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Kansas City Chiefs": 1.8,
-     "Los Angeles Rams": 2.05
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Kansas City Chiefs": 1.82,
-     "Los Angeles Rams": 2.08
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Kansas City Chiefs": 1.8,
-     "Los Angeles Rams": 2.05
+     "Atlanta Falcons": 3.65,
+     "Detroit Lions": 1.28
     }
    },
    "betmgm": {
     "h2h": {
-     "Kansas City Chiefs": 1.8,
-     "Los Angeles Rams": 2.05
+     "Atlanta Falcons": 3.6,
+     "Detroit Lions": 1.31
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Atlanta Falcons": 3.44,
+     "Detroit Lions": 1.34
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Atlanta Falcons": 3.5,
+     "Detroit Lions": 1.31
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Atlanta Falcons": 3.45,
+     "Detroit Lions": 1.34
+    }
+   }
+  },
+  "0236f9aa68d65ea03bd1ca025b749c20": {
+   "draftkings": {
+    "h2h": {
+     "Chicago Bears": 1.6,
+     "Jacksonville Jaguars": 2.4
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Chicago Bears": 1.6,
+     "Jacksonville Jaguars": 2.4
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Chicago Bears": 1.58,
+     "Jacksonville Jaguars": 2.5
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Chicago Bears": 1.63,
+     "Jacksonville Jaguars": 2.3
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Chicago Bears": 1.61,
+     "Jacksonville Jaguars": 2.4
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Chicago Bears": 1.6,
+     "Jacksonville Jaguars": 2.47
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Chicago Bears": 1.59,
+     "Jacksonville Jaguars": 2.45
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Chicago Bears": 1.59,
+     "Jacksonville Jaguars": 2.45
+    }
+   }
+  },
+  "b447fab53534af892f98a74eae26c1c6": {
+   "draftkings": {
+    "h2h": {
+     "Cincinnati Bengals": 1.31,
+     "Cleveland Browns": 3.63
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Cincinnati Bengals": 1.28,
+     "Cleveland Browns": 3.9
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Cincinnati Bengals": 1.28,
+     "Cleveland Browns": 3.85
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Cincinnati Bengals": 1.28,
+     "Cleveland Browns": 3.75
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Cincinnati Bengals": 1.29,
+     "Cleveland Browns": 3.75
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Cincinnati Bengals": 1.27,
+     "Cleveland Browns": 3.75
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Cincinnati Bengals": 1.28,
+     "Cleveland Browns": 3.8
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Cincinnati Bengals": 1.29,
+     "Cleveland Browns": 3.86
+    }
+   }
+  },
+  "1ccb61b811b7aae4270df22a67e6459f": {
+   "draftkings": {
+    "h2h": {
+     "Green Bay Packers": 1.37,
+     "New Orleans Saints": 3.23
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.3
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.3
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.1
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.25
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.35
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Green Bay Packers": 1.36,
+     "New Orleans Saints": 3.3
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Green Bay Packers": 1.35,
+     "New Orleans Saints": 3.35
+    }
+   }
+  },
+  "f8a92363386bd337975650879086cca6": {
+   "draftkings": {
+    "h2h": {
+     "Los Angeles Chargers": 3.42,
+     "Tampa Bay Buccaneers": 1.34
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Los Angeles Chargers": 3.5,
+     "Tampa Bay Buccaneers": 1.32
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Los Angeles Chargers": 3.27,
+     "Tampa Bay Buccaneers": 1.36
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Los Angeles Chargers": 3.45,
+     "Tampa Bay Buccaneers": 1.3
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Los Angeles Chargers": 3.3,
+     "Tampa Bay Buccaneers": 1.35
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Los Angeles Chargers": 3.4,
+     "Tampa Bay Buccaneers": 1.33
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Los Angeles Chargers": 3.25,
+     "Tampa Bay Buccaneers": 1.36
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Los Angeles Chargers": 3.3,
+     "Tampa Bay Buccaneers": 1.37
+    }
+   }
+  },
+  "a5495c3360b3bb13da76ba23a675c9ef": {
+   "draftkings": {
+    "h2h": {
+     "New York Giants": 3.77,
+     "San Francisco 49ers": 1.29
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "New York Giants": 3.9,
+     "San Francisco 49ers": 1.28
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "New York Giants": 3.8,
+     "San Francisco 49ers": 1.29
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "New York Giants": 3.6,
+     "San Francisco 49ers": 1.29
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "New York Giants": 3.8,
+     "San Francisco 49ers": 1.29
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "New York Giants": 3.66,
+     "San Francisco 49ers": 1.31
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "New York Giants": 3.75,
+     "San Francisco 49ers": 1.29
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "New York Giants": 3.65,
+     "San Francisco 49ers": 1.3
+    }
+   }
+  },
+  "ae3429e95ee704c7fd001cade20072d0": {
+   "draftkings": {
+    "h2h": {
+     "Tennessee Titans": 2.67,
+     "Washington Commanders": 1.5
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Tennessee Titans": 2.66,
+     "Washington Commanders": 1.51
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Tennessee Titans": 2.79,
+     "Washington Commanders": 1.48
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Tennessee Titans": 2.7,
+     "Washington Commanders": 1.47
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Tennessee Titans": 2.7,
+     "Washington Commanders": 1.48
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Tennessee Titans": 2.8,
+     "Washington Commanders": 1.48
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Tennessee Titans": 2.75,
+     "Washington Commanders": 1.48
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Tennessee Titans": 2.76,
+     "Washington Commanders": 1.47
+    }
+   }
+  },
+  "f4897f48a5351881280f7598bd826408": {
+   "draftkings": {
+    "h2h": {
+     "Arizona Cardinals": 2.65,
+     "Philadelphia Eagles": 1.51
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Arizona Cardinals": 2.76,
+     "Philadelphia Eagles": 1.48
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Arizona Cardinals": 2.75,
+     "Philadelphia Eagles": 1.5
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Arizona Cardinals": 2.7,
+     "Philadelphia Eagles": 1.47
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Arizona Cardinals": 2.7,
+     "Philadelphia Eagles": 1.48
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Arizona Cardinals": 2.81,
+     "Philadelphia Eagles": 1.48
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Arizona Cardinals": 2.75,
+     "Philadelphia Eagles": 1.48
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Arizona Cardinals": 2.76,
+     "Philadelphia Eagles": 1.47
+    }
+   }
+  },
+  "9a55467e1cd6310ae2af20d8154612e1": {
+   "draftkings": {
+    "h2h": {
+     "Denver Broncos": 1.07,
+     "Miami Dolphins": 9.8
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Denver Broncos": 1.04,
+     "Miami Dolphins": 13.0
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Denver Broncos": 1.05,
+     "Miami Dolphins": 11.41
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Denver Broncos": 1.05,
+     "Miami Dolphins": 10.0
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Denver Broncos": 1.06,
+     "Miami Dolphins": 11.5
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Denver Broncos": 1.07,
+     "Miami Dolphins": 9.69
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Denver Broncos": 1.05,
+     "Miami Dolphins": 11.0
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Denver Broncos": 1.07,
+     "Miami Dolphins": 9.0
+    }
+   }
+  },
+  "4116dbff75ab7957b69c2152f204b74d": {
+   "draftkings": {
+    "h2h": {
+     "Buffalo Bills": 1.2,
+     "New England Patriots": 4.9
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Buffalo Bills": 1.21,
+     "New England Patriots": 4.7
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Buffalo Bills": 1.21,
+     "New England Patriots": 4.64
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Buffalo Bills": 1.18,
+     "New England Patriots": 5.1
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Buffalo Bills": 1.22,
+     "New England Patriots": 4.6
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Buffalo Bills": 1.22,
+     "New England Patriots": 4.64
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Buffalo Bills": 1.19,
+     "New England Patriots": 4.75
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Buffalo Bills": 1.21,
+     "New England Patriots": 4.6
+    }
+   }
+  },
+  "c186c605febd6370b292469c9151cfb3": {
+   "draftkings": {
+    "h2h": {
+     "Carolina Panthers": 3.66,
+     "Minnesota Vikings": 1.3
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Carolina Panthers": 3.65,
+     "Minnesota Vikings": 1.3
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Carolina Panthers": 3.52,
+     "Minnesota Vikings": 1.32
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Carolina Panthers": 3.6,
+     "Minnesota Vikings": 1.29
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Carolina Panthers": 3.6,
+     "Minnesota Vikings": 1.31
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Carolina Panthers": 3.6,
+     "Minnesota Vikings": 1.31
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Carolina Panthers": 3.6,
+     "Minnesota Vikings": 1.31
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Carolina Panthers": 3.63,
+     "Minnesota Vikings": 1.32
     }
    }
   }
  },
- "snap_ts": "2026-12-03T11:57:39Z"
+ "snap_ts": "2026-12-05T21:46:23Z"
 }
