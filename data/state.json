@@ -2,62 +2,63 @@
  "calls": {
   "2026-12-05": 1,
   "2026-12-06": 3,
-  "2026-12-07": 2
+  "2026-12-07": 2,
+  "2026-12-08": 1
  },
- "last_poll": "2026-12-07T11:11:25Z",
- "remaining": 493,
+ "last_poll": "2026-12-08T00:32:39Z",
+ "remaining": 492,
  "alerted": {},
  "snap": {
   "0db4646c964ecdff19957373fe707546": {
    "draftkings": {
     "h2h": {
-     "Dallas Cowboys": 3.43,
-     "Seattle Seahawks": 1.34
+     "Dallas Cowboys": 3.17,
+     "Seattle Seahawks": 1.38
     }
    },
    "fanduel": {
     "h2h": {
-     "Dallas Cowboys": 3.6,
-     "Seattle Seahawks": 1.31
+     "Dallas Cowboys": 3.15,
+     "Seattle Seahawks": 1.38
     }
    },
    "betonlineag": {
     "h2h": {
-     "Dallas Cowboys": 3.26,
-     "Seattle Seahawks": 1.36
+     "Dallas Cowboys": 3.15,
+     "Seattle Seahawks": 1.38
     }
    },
    "betrivers": {
     "h2h": {
-     "Dallas Cowboys": 3.55,
-     "Seattle Seahawks": 1.3
+     "Dallas Cowboys": 3.15,
+     "Seattle Seahawks": 1.36
     }
    },
    "betmgm": {
     "h2h": {
-     "Dallas Cowboys": 3.4,
-     "Seattle Seahawks": 1.34
+     "Dallas Cowboys": 3.2,
+     "Seattle Seahawks": 1.36
     }
    },
    "pinnacle": {
     "h2h": {
-     "Dallas Cowboys": 3.43,
-     "Seattle Seahawks": 1.36
+     "Dallas Cowboys": 3.32,
+     "Seattle Seahawks": 1.37
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Dallas Cowboys": 3.5,
-     "Seattle Seahawks": 1.33
+     "Dallas Cowboys": 3.1,
+     "Seattle Seahawks": 1.38
     }
    },
    "bovada": {
     "h2h": {
-     "Dallas Cowboys": 3.4,
-     "Seattle Seahawks": 1.34
+     "Dallas Cowboys": 3.25,
+     "Seattle Seahawks": 1.36
     }
    }
   }
  },
- "snap_ts": "2026-12-07T11:11:25Z"
+ "snap_ts": "2026-12-08T00:32:39Z"
 }
