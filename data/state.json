@@ -1,63 +1,63 @@
 {
  "calls": {
-  "2026-12-06": 3,
   "2026-12-07": 2,
-  "2026-12-08": 1
+  "2026-12-08": 1,
+  "2026-12-10": 1
  },
- "last_poll": "2026-12-08T00:32:39Z",
- "remaining": 492,
+ "last_poll": "2026-12-10T10:42:44Z",
+ "remaining": 491,
  "alerted": {},
  "snap": {
-  "0db4646c964ecdff19957373fe707546": {
+  "01548e41e7ba5318bb25c9bc2a32f73d": {
    "draftkings": {
     "h2h": {
-     "Dallas Cowboys": 3.17,
-     "Seattle Seahawks": 1.38
+     "Minnesota Vikings": 1.44,
+     "New England Patriots": 2.9
     }
    },
    "fanduel": {
     "h2h": {
-     "Dallas Cowboys": 3.15,
-     "Seattle Seahawks": 1.38
+     "Minnesota Vikings": 1.4,
+     "New England Patriots": 3.05
     }
    },
    "betonlineag": {
     "h2h": {
-     "Dallas Cowboys": 3.15,
-     "Seattle Seahawks": 1.38
+     "Minnesota Vikings": 1.41,
+     "New England Patriots": 3.03
     }
    },
    "betrivers": {
     "h2h": {
-     "Dallas Cowboys": 3.15,
-     "Seattle Seahawks": 1.36
+     "Minnesota Vikings": 1.43,
+     "New England Patriots": 2.85
     }
    },
    "betmgm": {
     "h2h": {
-     "Dallas Cowboys": 3.2,
-     "Seattle Seahawks": 1.36
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Dallas Cowboys": 3.32,
-     "Seattle Seahawks": 1.37
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Dallas Cowboys": 3.1,
-     "Seattle Seahawks": 1.38
+     "Minnesota Vikings": 1.43,
+     "New England Patriots": 2.95
     }
    },
    "bovada": {
     "h2h": {
-     "Dallas Cowboys": 3.25,
-     "Seattle Seahawks": 1.36
+     "Minnesota Vikings": 1.43,
+     "New England Patriots": 2.95
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Minnesota Vikings": 1.44,
+     "New England Patriots": 3.01
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Minnesota Vikings": 1.42,
+     "New England Patriots": 3.0
     }
    }
   }
  },
- "snap_ts": "2026-12-08T00:32:39Z"
+ "snap_ts": "2026-12-10T10:42:44Z"
 }
