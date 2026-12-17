@@ -1,22 +1,22 @@
 {
  "calls": {
   "2026-12-14": 1,
-  "2026-12-17": 4
+  "2026-12-17": 5
  },
- "last_poll": "2026-12-17T19:22:08Z",
- "remaining": 484,
+ "last_poll": "2026-12-17T22:58:08Z",
+ "remaining": 483,
  "alerted": {},
  "snap": {
   "790af233087803c297861901ffa271d7": {
    "draftkings": {
     "h2h": {
-     "Los Angeles Chargers": 5.22,
+     "Los Angeles Chargers": 5.28,
      "San Francisco 49ers": 1.18
     }
    },
    "fanduel": {
     "h2h": {
-     "Los Angeles Chargers": 5.3,
+     "Los Angeles Chargers": 5.6,
      "San Francisco 49ers": 1.17
     }
    },
@@ -28,14 +28,14 @@
    },
    "betrivers": {
     "h2h": {
-     "Los Angeles Chargers": 5.8,
-     "San Francisco 49ers": 1.14
+     "Los Angeles Chargers": 5.6,
+     "San Francisco 49ers": 1.15
     }
    },
    "betmgm": {
     "h2h": {
-     "Los Angeles Chargers": 5.0,
-     "San Francisco 49ers": 1.19
+     "Los Angeles Chargers": 5.5,
+     "San Francisco 49ers": 1.17
     }
    },
    "hardrockbet": {
@@ -46,17 +46,17 @@
    },
    "pinnacle": {
     "h2h": {
-     "Los Angeles Chargers": 4.98,
-     "San Francisco 49ers": 1.2
+     "Los Angeles Chargers": 4.95,
+     "San Francisco 49ers": 1.21
     }
    },
    "bovada": {
     "h2h": {
-     "Los Angeles Chargers": 4.9,
-     "San Francisco 49ers": 1.19
+     "Los Angeles Chargers": 4.85,
+     "San Francisco 49ers": 1.2
     }
    }
   }
  },
- "snap_ts": "2026-12-17T19:22:08Z"
+ "snap_ts": "2026-12-17T22:58:08Z"
 }
