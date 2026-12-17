@@ -1,62 +1,62 @@
 {
  "calls": {
-  "2026-12-13": 2,
-  "2026-12-14": 1
+  "2026-12-14": 1,
+  "2026-12-17": 1
  },
- "last_poll": "2026-12-14T06:41:53Z",
- "remaining": 488,
+ "last_poll": "2026-12-17T01:19:52Z",
+ "remaining": 487,
  "alerted": {},
  "snap": {
-  "690e2ee2ed5f0875f7cbaecdc51373f5": {
+  "790af233087803c297861901ffa271d7": {
    "draftkings": {
     "h2h": {
-     "Jacksonville Jaguars": 1.37,
-     "Pittsburgh Steelers": 3.24
+     "Los Angeles Chargers": 5.83,
+     "San Francisco 49ers": 1.15
     }
    },
    "fanduel": {
     "h2h": {
-     "Jacksonville Jaguars": 1.34,
-     "Pittsburgh Steelers": 3.35
+     "Los Angeles Chargers": 6.2,
+     "San Francisco 49ers": 1.14
     }
    },
    "betonlineag": {
     "h2h": {
-     "Jacksonville Jaguars": 1.34,
-     "Pittsburgh Steelers": 3.37
+     "Los Angeles Chargers": 6.05,
+     "San Francisco 49ers": 1.14
     }
    },
    "betrivers": {
     "h2h": {
-     "Jacksonville Jaguars": 1.36,
-     "Pittsburgh Steelers": 3.2
+     "Los Angeles Chargers": 6.4,
+     "San Francisco 49ers": 1.12
     }
    },
    "betmgm": {
     "h2h": {
-     "Jacksonville Jaguars": 1.36,
-     "Pittsburgh Steelers": 3.25
+     "Los Angeles Chargers": 6.0,
+     "San Francisco 49ers": 1.15
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Jacksonville Jaguars": 1.33,
-     "Pittsburgh Steelers": 3.3
+     "Los Angeles Chargers": 6.0,
+     "San Francisco 49ers": 1.13
     }
    },
    "pinnacle": {
     "h2h": {
-     "Jacksonville Jaguars": 1.39,
-     "Pittsburgh Steelers": 3.2
+     "Los Angeles Chargers": 6.14,
+     "San Francisco 49ers": 1.14
     }
    },
    "bovada": {
     "h2h": {
-     "Jacksonville Jaguars": 1.36,
-     "Pittsburgh Steelers": 3.25
+     "Los Angeles Chargers": 6.0,
+     "San Francisco 49ers": 1.14
     }
    }
   }
  },
- "snap_ts": "2026-12-14T06:41:53Z"
+ "snap_ts": "2026-12-17T01:19:52Z"
 }
