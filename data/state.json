@@ -1,61 +1,62 @@
 {
  "calls": {
-  "2026-12-17": 5
+  "2026-12-17": 5,
+  "2026-12-18": 1
  },
- "last_poll": "2026-12-17T22:58:08Z",
- "remaining": 483,
+ "last_poll": "2026-12-18T23:25:24Z",
+ "remaining": 482,
  "alerted": {},
  "snap": {
-  "790af233087803c297861901ffa271d7": {
+  "171aba127aaad3dcbe32a02fc194eb32": {
    "draftkings": {
     "h2h": {
-     "Los Angeles Chargers": 5.28,
-     "San Francisco 49ers": 1.18
+     "Philadelphia Eagles": 6.13,
+     "Seattle Seahawks": 1.14
     }
    },
    "fanduel": {
     "h2h": {
-     "Los Angeles Chargers": 5.6,
-     "San Francisco 49ers": 1.17
+     "Philadelphia Eagles": 6.7,
+     "Seattle Seahawks": 1.12
     }
    },
    "betonlineag": {
     "h2h": {
-     "Los Angeles Chargers": 5.0,
-     "San Francisco 49ers": 1.19
+     "Philadelphia Eagles": 5.76,
+     "Seattle Seahawks": 1.15
     }
    },
    "betrivers": {
     "h2h": {
-     "Los Angeles Chargers": 5.6,
-     "San Francisco 49ers": 1.15
+     "Philadelphia Eagles": 6.25,
+     "Seattle Seahawks": 1.12
     }
    },
    "betmgm": {
     "h2h": {
-     "Los Angeles Chargers": 5.5,
-     "San Francisco 49ers": 1.17
+     "Philadelphia Eagles": 6.0,
+     "Seattle Seahawks": 1.15
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Los Angeles Chargers": 5.25,
-     "San Francisco 49ers": 1.17
+     "Philadelphia Eagles": 6.5,
+     "Seattle Seahawks": 1.12
     }
    },
    "pinnacle": {
     "h2h": {
-     "Los Angeles Chargers": 4.95,
-     "San Francisco 49ers": 1.21
+     "Philadelphia Eagles": 5.21,
+     "Seattle Seahawks": 1.18
     }
    },
    "bovada": {
     "h2h": {
-     "Los Angeles Chargers": 4.85,
-     "San Francisco 49ers": 1.2
+     "Philadelphia Eagles": 5.1,
+     "Seattle Seahawks": 1.18
     }
    }
   }
  },
- "snap_ts": "2026-12-17T22:58:08Z"
+ "snap_ts": "2026-12-18T23:25:24Z"
 }
