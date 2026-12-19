@@ -2,23 +2,23 @@
  "calls": {
   "2026-12-17": 5,
   "2026-12-18": 1,
-  "2026-12-19": 2
+  "2026-12-19": 3
  },
- "last_poll": "2026-12-19T08:28:25Z",
- "remaining": 480,
+ "last_poll": "2026-12-19T14:31:54Z",
+ "remaining": 479,
  "alerted": {},
  "snap": {
   "171aba127aaad3dcbe32a02fc194eb32": {
    "draftkings": {
     "h2h": {
-     "Philadelphia Eagles": 6.17,
+     "Philadelphia Eagles": 6.28,
      "Seattle Seahawks": 1.14
     }
    },
    "fanduel": {
     "h2h": {
-     "Philadelphia Eagles": 6.4,
-     "Seattle Seahawks": 1.13
+     "Philadelphia Eagles": 6.2,
+     "Seattle Seahawks": 1.14
     }
    },
    "betonlineag": {
@@ -47,7 +47,7 @@
    },
    "pinnacle": {
     "h2h": {
-     "Philadelphia Eagles": 5.24,
+     "Philadelphia Eagles": 5.42,
      "Seattle Seahawks": 1.18
     }
    },
@@ -62,19 +62,19 @@
    "draftkings": {
     "h2h": {
      "Buffalo Bills": 1.58,
-     "Chicago Bears": 2.45
+     "Chicago Bears": 2.44
     }
    },
    "fanduel": {
     "h2h": {
-     "Buffalo Bills": 1.57,
-     "Chicago Bears": 2.46
+     "Buffalo Bills": 1.56,
+     "Chicago Bears": 2.5
     }
    },
    "betonlineag": {
     "h2h": {
-     "Buffalo Bills": 1.56,
-     "Chicago Bears": 2.57
+     "Buffalo Bills": 1.54,
+     "Chicago Bears": 2.61
     }
    },
    "betrivers": {
@@ -85,7 +85,7 @@
    },
    "betmgm": {
     "h2h": {
-     "Buffalo Bills": 1.57,
+     "Buffalo Bills": 1.54,
      "Chicago Bears": 2.5
     }
    },
@@ -97,8 +97,8 @@
    },
    "pinnacle": {
     "h2h": {
-     "Buffalo Bills": 1.54,
-     "Chicago Bears": 2.61
+     "Buffalo Bills": 1.55,
+     "Chicago Bears": 2.62
     }
    },
    "bovada": {
@@ -109,5 +109,5 @@
    }
   }
  },
- "snap_ts": "2026-12-19T08:28:25Z"
+ "snap_ts": "2026-12-19T14:31:54Z"
 }
