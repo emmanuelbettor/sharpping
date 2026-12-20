@@ -3,166 +3,16 @@
   "2026-12-17": 5,
   "2026-12-18": 1,
   "2026-12-19": 5,
-  "2026-12-20": 5
+  "2026-12-20": 6
  },
- "last_poll": "2026-12-20T20:07:33Z",
- "remaining": 472,
+ "last_poll": "2026-12-20T23:35:32Z",
+ "remaining": 471,
  "alerted": {},
  "snap": {
-  "d8cd12e7684fa2aa39f5b188ef6e62e0": {
-   "draftkings": {
-    "h2h": {
-     "Arizona Cardinals": 2.83,
-     "New York Jets": 1.45
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Arizona Cardinals": 2.88,
-     "New York Jets": 1.44
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Arizona Cardinals": 2.77,
-     "New York Jets": 1.49
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Arizona Cardinals": 2.75,
-     "New York Jets": 1.44
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Arizona Cardinals": 2.8,
-     "New York Jets": 1.45
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Arizona Cardinals": 2.85,
-     "New York Jets": 1.44
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Arizona Cardinals": 2.79,
-     "New York Jets": 1.5
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Arizona Cardinals": 2.75,
-     "New York Jets": 1.48
-    }
-   }
-  },
-  "77396e9d565860fbfd05779028223a8a": {
-   "draftkings": {
-    "h2h": {
-     "Dallas Cowboys": 2.79,
-     "Los Angeles Rams": 1.47
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Dallas Cowboys": 2.72,
-     "Los Angeles Rams": 1.49
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Dallas Cowboys": 2.73,
-     "Los Angeles Rams": 1.51
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Dallas Cowboys": 2.45,
-     "Los Angeles Rams": 1.56
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Dallas Cowboys": 2.75,
-     "Los Angeles Rams": 1.48
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Dallas Cowboys": 2.75,
-     "Los Angeles Rams": 1.48
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Dallas Cowboys": 2.75,
-     "Los Angeles Rams": 1.51
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Dallas Cowboys": 2.7,
-     "Los Angeles Rams": 1.5
-    }
-   }
-  },
-  "9f507007b9c0a7082c1471a5fa841336": {
-   "draftkings": {
-    "h2h": {
-     "Denver Broncos": 1.35,
-     "Las Vegas Raiders": 3.32
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Denver Broncos": 1.32,
-     "Las Vegas Raiders": 3.5
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Denver Broncos": 1.33,
-     "Las Vegas Raiders": 3.45
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Denver Broncos": 1.38,
-     "Las Vegas Raiders": 3.0
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Denver Broncos": 1.33,
-     "Las Vegas Raiders": 3.5
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Denver Broncos": 1.31,
-     "Las Vegas Raiders": 3.5
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Denver Broncos": 1.35,
-     "Las Vegas Raiders": 3.45
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Denver Broncos": 1.34,
-     "Las Vegas Raiders": 3.45
-    }
-   }
-  },
   "b34897a0368d570291d44e176c0c2331": {
    "draftkings": {
     "h2h": {
-     "Detroit Lions": 2.52,
+     "Detroit Lions": 2.53,
      "Minnesota Vikings": 1.55
     }
    },
@@ -174,20 +24,20 @@
    },
    "betonlineag": {
     "h2h": {
-     "Detroit Lions": 2.61,
-     "Minnesota Vikings": 1.54
+     "Detroit Lions": 2.65,
+     "Minnesota Vikings": 1.53
     }
    },
    "betrivers": {
     "h2h": {
-     "Detroit Lions": 2.63,
-     "Minnesota Vikings": 1.5
+     "Detroit Lions": 2.55,
+     "Minnesota Vikings": 1.53
     }
    },
    "betmgm": {
     "h2h": {
-     "Detroit Lions": 2.6,
-     "Minnesota Vikings": 1.53
+     "Detroit Lions": 2.65,
+     "Minnesota Vikings": 1.5
     }
    },
    "hardrockbet": {
@@ -198,17 +48,17 @@
    },
    "pinnacle": {
     "h2h": {
-     "Detroit Lions": 2.65,
-     "Minnesota Vikings": 1.54
+     "Detroit Lions": 2.68,
+     "Minnesota Vikings": 1.53
     }
    },
    "bovada": {
     "h2h": {
-     "Detroit Lions": 2.63,
+     "Detroit Lions": 2.65,
      "Minnesota Vikings": 1.53
     }
    }
   }
  },
- "snap_ts": "2026-12-20T20:07:33Z"
+ "snap_ts": "2026-12-20T23:35:32Z"
 }
