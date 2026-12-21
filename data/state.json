@@ -1,64 +1,64 @@
 {
  "calls": {
-  "2026-12-17": 5,
   "2026-12-18": 1,
   "2026-12-19": 5,
-  "2026-12-20": 6
+  "2026-12-20": 6,
+  "2026-12-21": 1
  },
- "last_poll": "2026-12-20T23:35:32Z",
- "remaining": 471,
+ "last_poll": "2026-12-21T02:42:12Z",
+ "remaining": 470,
  "alerted": {},
  "snap": {
-  "b34897a0368d570291d44e176c0c2331": {
+  "b2759105c27a25289ea1938f290c50fd": {
    "draftkings": {
     "h2h": {
-     "Detroit Lions": 2.53,
-     "Minnesota Vikings": 1.55
+     "Kansas City Chiefs": 1.17,
+     "New England Patriots": 5.41
     }
    },
    "fanduel": {
     "h2h": {
-     "Detroit Lions": 2.68,
-     "Minnesota Vikings": 1.5
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.6
     }
    },
    "betonlineag": {
     "h2h": {
-     "Detroit Lions": 2.65,
-     "Minnesota Vikings": 1.53
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.69
     }
    },
    "betrivers": {
     "h2h": {
-     "Detroit Lions": 2.55,
-     "Minnesota Vikings": 1.53
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.5
     }
    },
    "betmgm": {
     "h2h": {
-     "Detroit Lions": 2.65,
-     "Minnesota Vikings": 1.5
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.75
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Detroit Lions": 2.6,
-     "Minnesota Vikings": 1.51
+     "Kansas City Chiefs": 1.14,
+     "New England Patriots": 5.75
     }
    },
    "pinnacle": {
     "h2h": {
-     "Detroit Lions": 2.68,
-     "Minnesota Vikings": 1.53
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.7
     }
    },
    "bovada": {
     "h2h": {
-     "Detroit Lions": 2.65,
-     "Minnesota Vikings": 1.53
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.6
     }
    }
   }
  },
- "snap_ts": "2026-12-20T23:35:32Z"
+ "snap_ts": "2026-12-21T02:42:12Z"
 }
