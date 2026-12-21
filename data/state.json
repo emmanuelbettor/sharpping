@@ -3,23 +3,23 @@
   "2026-12-18": 1,
   "2026-12-19": 5,
   "2026-12-20": 6,
-  "2026-12-21": 1
+  "2026-12-21": 2
  },
- "last_poll": "2026-12-21T02:42:12Z",
- "remaining": 470,
+ "last_poll": "2026-12-21T09:44:44Z",
+ "remaining": 469,
  "alerted": {},
  "snap": {
   "b2759105c27a25289ea1938f290c50fd": {
    "draftkings": {
     "h2h": {
      "Kansas City Chiefs": 1.17,
-     "New England Patriots": 5.41
+     "New England Patriots": 5.45
     }
    },
    "fanduel": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.6
+     "Kansas City Chiefs": 1.15,
+     "New England Patriots": 5.8
     }
    },
    "betonlineag": {
@@ -42,14 +42,14 @@
    },
    "hardrockbet": {
     "h2h": {
-     "Kansas City Chiefs": 1.14,
+     "Kansas City Chiefs": 1.13,
      "New England Patriots": 5.75
     }
    },
    "pinnacle": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.7
+     "Kansas City Chiefs": 1.17,
+     "New England Patriots": 5.66
     }
    },
    "bovada": {
@@ -60,5 +60,5 @@
    }
   }
  },
- "snap_ts": "2026-12-21T02:42:12Z"
+ "snap_ts": "2026-12-21T09:44:44Z"
 }
