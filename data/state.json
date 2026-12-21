@@ -3,29 +3,29 @@
   "2026-12-18": 1,
   "2026-12-19": 5,
   "2026-12-20": 6,
-  "2026-12-21": 2
+  "2026-12-21": 3
  },
- "last_poll": "2026-12-21T09:44:44Z",
- "remaining": 469,
+ "last_poll": "2026-12-21T19:31:10Z",
+ "remaining": 468,
  "alerted": {},
  "snap": {
   "b2759105c27a25289ea1938f290c50fd": {
    "draftkings": {
     "h2h": {
-     "Kansas City Chiefs": 1.17,
-     "New England Patriots": 5.45
+     "Kansas City Chiefs": 1.16,
+     "New England Patriots": 5.53
     }
    },
    "fanduel": {
     "h2h": {
-     "Kansas City Chiefs": 1.15,
-     "New England Patriots": 5.8
+     "Kansas City Chiefs": 1.13,
+     "New England Patriots": 6.4
     }
    },
    "betonlineag": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.69
+     "Kansas City Chiefs": 1.17,
+     "New England Patriots": 5.37
     }
    },
    "betrivers": {
@@ -36,29 +36,29 @@
    },
    "betmgm": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.75
+     "Kansas City Chiefs": 1.14,
+     "New England Patriots": 6.25
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Kansas City Chiefs": 1.13,
+     "Kansas City Chiefs": 1.14,
      "New England Patriots": 5.75
     }
    },
    "pinnacle": {
     "h2h": {
-     "Kansas City Chiefs": 1.17,
-     "New England Patriots": 5.66
+     "Kansas City Chiefs": 1.18,
+     "New England Patriots": 5.45
     }
    },
    "bovada": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.6
+     "Kansas City Chiefs": 1.17,
+     "New England Patriots": 5.35
     }
    }
   }
  },
- "snap_ts": "2026-12-21T09:44:44Z"
+ "snap_ts": "2026-12-21T19:31:10Z"
 }
