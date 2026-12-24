@@ -1,41 +1,41 @@
 {
  "calls": {
   "2026-12-21": 3,
-  "2026-12-24": 3
+  "2026-12-24": 4
  },
- "last_poll": "2026-12-24T15:29:35Z",
- "remaining": 465,
+ "last_poll": "2026-12-24T20:48:42Z",
+ "remaining": 464,
  "alerted": {},
  "snap": {
   "3f226ec5402c6ec4d84a59be80c2fa67": {
    "draftkings": {
     "h2h": {
-     "Houston Texans": 1.31,
-     "Philadelphia Eagles": 3.63
+     "Houston Texans": 1.34,
+     "Philadelphia Eagles": 3.38
     }
    },
    "fanduel": {
-    "h2h": {
-     "Houston Texans": 1.3,
-     "Philadelphia Eagles": 3.65
-    }
-   },
-   "betmgm": {
     "h2h": {
      "Houston Texans": 1.31,
      "Philadelphia Eagles": 3.6
     }
    },
+   "betmgm": {
+    "h2h": {
+     "Houston Texans": 1.34,
+     "Philadelphia Eagles": 3.4
+    }
+   },
    "betonlineag": {
     "h2h": {
-     "Houston Texans": 1.3,
-     "Philadelphia Eagles": 3.7
+     "Houston Texans": 1.34,
+     "Philadelphia Eagles": 3.41
     }
    },
    "betrivers": {
     "h2h": {
-     "Houston Texans": 1.29,
-     "Philadelphia Eagles": 3.65
+     "Houston Texans": 1.3,
+     "Philadelphia Eagles": 3.55
     }
    },
    "hardrockbet": {
@@ -46,17 +46,67 @@
    },
    "pinnacle": {
     "h2h": {
-     "Houston Texans": 1.33,
-     "Philadelphia Eagles": 3.57
+     "Houston Texans": 1.35,
+     "Philadelphia Eagles": 3.45
     }
    },
    "bovada": {
     "h2h": {
-     "Houston Texans": 1.31,
-     "Philadelphia Eagles": 3.6
+     "Houston Texans": 1.34,
+     "Philadelphia Eagles": 3.45
+    }
+   }
+  },
+  "2828c07018dfafbe96aba205809cc7ac": {
+   "draftkings": {
+    "h2h": {
+     "Chicago Bears": 1.6,
+     "Green Bay Packers": 2.41
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Chicago Bears": 1.56,
+     "Green Bay Packers": 2.52
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Chicago Bears": 1.53,
+     "Green Bay Packers": 2.55
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Chicago Bears": 1.54,
+     "Green Bay Packers": 2.61
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Chicago Bears": 1.56,
+     "Green Bay Packers": 2.43
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Chicago Bears": 1.54,
+     "Green Bay Packers": 2.55
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Chicago Bears": 1.54,
+     "Green Bay Packers": 2.62
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Chicago Bears": 1.53,
+     "Green Bay Packers": 2.65
     }
    }
   }
  },
- "snap_ts": "2026-12-24T15:29:35Z"
+ "snap_ts": "2026-12-24T20:48:42Z"
 }
