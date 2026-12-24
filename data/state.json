@@ -1,62 +1,62 @@
 {
  "calls": {
-  "2026-12-20": 6,
-  "2026-12-21": 3
+  "2026-12-21": 3,
+  "2026-12-24": 1
  },
- "last_poll": "2026-12-21T19:31:10Z",
- "remaining": 468,
+ "last_poll": "2026-12-24T01:31:07Z",
+ "remaining": 467,
  "alerted": {},
  "snap": {
-  "b2759105c27a25289ea1938f290c50fd": {
+  "3f226ec5402c6ec4d84a59be80c2fa67": {
    "draftkings": {
     "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.53
+     "Houston Texans": 1.28,
+     "Philadelphia Eagles": 3.86
     }
    },
    "fanduel": {
     "h2h": {
-     "Kansas City Chiefs": 1.13,
-     "New England Patriots": 6.4
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Kansas City Chiefs": 1.17,
-     "New England Patriots": 5.37
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Kansas City Chiefs": 1.16,
-     "New England Patriots": 5.5
+     "Houston Texans": 1.26,
+     "Philadelphia Eagles": 4.1
     }
    },
    "betmgm": {
     "h2h": {
-     "Kansas City Chiefs": 1.14,
-     "New England Patriots": 6.25
+     "Houston Texans": 1.29,
+     "Philadelphia Eagles": 3.8
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Houston Texans": 1.29,
+     "Philadelphia Eagles": 3.8
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Houston Texans": 1.29,
+     "Philadelphia Eagles": 3.65
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Kansas City Chiefs": 1.14,
-     "New England Patriots": 5.75
+     "Houston Texans": 1.27,
+     "Philadelphia Eagles": 3.75
     }
    },
    "pinnacle": {
     "h2h": {
-     "Kansas City Chiefs": 1.18,
-     "New England Patriots": 5.45
+     "Houston Texans": 1.29,
+     "Philadelphia Eagles": 3.84
     }
    },
    "bovada": {
     "h2h": {
-     "Kansas City Chiefs": 1.17,
-     "New England Patriots": 5.35
+     "Houston Texans": 1.28,
+     "Philadelphia Eagles": 3.8
     }
    }
   }
  },
- "snap_ts": "2026-12-21T19:31:10Z"
+ "snap_ts": "2026-12-24T01:31:07Z"
 }
