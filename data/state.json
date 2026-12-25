@@ -1,73 +1,23 @@
 {
  "calls": {
   "2026-12-24": 4,
-  "2026-12-25": 3
+  "2026-12-25": 4
  },
- "last_poll": "2026-12-25T15:13:09Z",
- "remaining": 461,
+ "last_poll": "2026-12-25T20:37:02Z",
+ "remaining": 460,
  "alerted": {},
  "snap": {
-  "2828c07018dfafbe96aba205809cc7ac": {
-   "draftkings": {
-    "h2h": {
-     "Chicago Bears": 1.56,
-     "Green Bay Packers": 2.51
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Chicago Bears": 1.58,
-     "Green Bay Packers": 2.44
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Chicago Bears": 1.54,
-     "Green Bay Packers": 2.55
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Chicago Bears": 1.53,
-     "Green Bay Packers": 2.65
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Chicago Bears": 1.53,
-     "Green Bay Packers": 2.55
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Chicago Bears": 1.53,
-     "Green Bay Packers": 2.6
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Chicago Bears": 1.57,
-     "Green Bay Packers": 2.57
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Chicago Bears": 1.56,
-     "Green Bay Packers": 2.55
-    }
-   }
-  },
   "126f27c71e8130ef87de0d137e833d9b": {
    "draftkings": {
     "h2h": {
-     "Buffalo Bills": 1.55,
-     "Denver Broncos": 2.52
+     "Buffalo Bills": 1.6,
+     "Denver Broncos": 2.41
     }
    },
    "fanduel": {
     "h2h": {
-     "Buffalo Bills": 1.56,
-     "Denver Broncos": 2.5
+     "Buffalo Bills": 1.6,
+     "Denver Broncos": 2.4
     }
    },
    "betmgm": {
@@ -78,8 +28,8 @@
    },
    "betonlineag": {
     "h2h": {
-     "Buffalo Bills": 1.57,
-     "Denver Broncos": 2.53
+     "Buffalo Bills": 1.6,
+     "Denver Broncos": 2.48
     }
    },
    "betrivers": {
@@ -90,34 +40,34 @@
    },
    "hardrockbet": {
     "h2h": {
-     "Buffalo Bills": 1.56,
-     "Denver Broncos": 2.5
+     "Buffalo Bills": 1.54,
+     "Denver Broncos": 2.55
     }
    },
    "pinnacle": {
     "h2h": {
-     "Buffalo Bills": 1.58,
-     "Denver Broncos": 2.53
+     "Buffalo Bills": 1.61,
+     "Denver Broncos": 2.48
     }
    },
    "bovada": {
     "h2h": {
-     "Buffalo Bills": 1.57,
-     "Denver Broncos": 2.5
+     "Buffalo Bills": 1.59,
+     "Denver Broncos": 2.45
     }
    }
   },
   "f1af9705dbd2bbe4f1555f080ad06ba2": {
    "draftkings": {
     "h2h": {
-     "Los Angeles Rams": 2.69,
-     "Seattle Seahawks": 1.5
+     "Los Angeles Rams": 2.64,
+     "Seattle Seahawks": 1.51
     }
    },
    "fanduel": {
     "h2h": {
-     "Los Angeles Rams": 2.76,
-     "Seattle Seahawks": 1.48
+     "Los Angeles Rams": 2.66,
+     "Seattle Seahawks": 1.51
     }
    },
    "betmgm": {
@@ -146,7 +96,7 @@
    },
    "pinnacle": {
     "h2h": {
-     "Los Angeles Rams": 2.7,
+     "Los Angeles Rams": 2.71,
      "Seattle Seahawks": 1.52
     }
    },
@@ -158,5 +108,5 @@
    }
   }
  },
- "snap_ts": "2026-12-25T15:13:09Z"
+ "snap_ts": "2026-12-25T20:37:02Z"
 }
