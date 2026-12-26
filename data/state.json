@@ -2,73 +2,23 @@
  "calls": {
   "2026-12-24": 4,
   "2026-12-25": 4,
-  "2026-12-26": 1
+  "2026-12-26": 2
  },
- "last_poll": "2026-12-26T00:37:08Z",
- "remaining": 459,
+ "last_poll": "2026-12-26T06:42:55Z",
+ "remaining": 458,
  "alerted": {},
  "snap": {
-  "f1af9705dbd2bbe4f1555f080ad06ba2": {
-   "draftkings": {
-    "h2h": {
-     "Los Angeles Rams": 2.7,
-     "Seattle Seahawks": 1.49
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Los Angeles Rams": 2.76,
-     "Seattle Seahawks": 1.48
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Los Angeles Rams": 2.75,
-     "Seattle Seahawks": 1.48
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Los Angeles Rams": 2.79,
-     "Seattle Seahawks": 1.48
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Los Angeles Rams": 2.6,
-     "Seattle Seahawks": 1.51
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Los Angeles Rams": 2.75,
-     "Seattle Seahawks": 1.48
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Los Angeles Rams": 2.78,
-     "Seattle Seahawks": 1.5
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Los Angeles Rams": 2.72,
-     "Seattle Seahawks": 1.49
-    }
-   }
-  },
   "ca8982dccb6c3ae01525800317287f02": {
    "draftkings": {
     "h2h": {
      "Cincinnati Bengals": 1.23,
-     "Indianapolis Colts": 4.38
+     "Indianapolis Colts": 4.37
     }
    },
    "fanduel": {
     "h2h": {
-     "Cincinnati Bengals": 1.24,
-     "Indianapolis Colts": 4.3
+     "Cincinnati Bengals": 1.22,
+     "Indianapolis Colts": 4.6
     }
    },
    "betonlineag": {
@@ -79,35 +29,85 @@
    },
    "betrivers": {
     "h2h": {
-     "Cincinnati Bengals": 1.26,
-     "Indianapolis Colts": 3.85
+     "Cincinnati Bengals": 1.23,
+     "Indianapolis Colts": 4.1
     }
    },
    "betmgm": {
     "h2h": {
-     "Cincinnati Bengals": 1.24,
-     "Indianapolis Colts": 4.33
+     "Cincinnati Bengals": 1.22,
+     "Indianapolis Colts": 4.4
     }
    },
    "pinnacle": {
     "h2h": {
-     "Cincinnati Bengals": 1.25,
-     "Indianapolis Colts": 4.23
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.3
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Cincinnati Bengals": 1.24,
+     "Cincinnati Bengals": 1.22,
      "Indianapolis Colts": 4.25
     }
    },
    "bovada": {
     "h2h": {
      "Cincinnati Bengals": 1.24,
-     "Indianapolis Colts": 4.15
+     "Indianapolis Colts": 4.25
+    }
+   }
+  },
+  "cf5cefa5556bcd0156bd394171ef6c8e": {
+   "draftkings": {
+    "h2h": {
+     "Minnesota Vikings": 1.3,
+     "Washington Commanders": 3.67
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Minnesota Vikings": 1.3,
+     "Washington Commanders": 3.7
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Minnesota Vikings": 1.29,
+     "Washington Commanders": 3.8
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Minnesota Vikings": 1.3,
+     "Washington Commanders": 3.45
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Minnesota Vikings": 1.31,
+     "Washington Commanders": 3.7
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Minnesota Vikings": 1.29,
+     "Washington Commanders": 3.75
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Minnesota Vikings": 1.29,
+     "Washington Commanders": 3.82
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Minnesota Vikings": 1.29,
+     "Washington Commanders": 3.75
     }
    }
   }
  },
- "snap_ts": "2026-12-26T00:37:08Z"
+ "snap_ts": "2026-12-26T06:42:55Z"
 }
