@@ -1,85 +1,36 @@
 {
  "calls": {
   "2026-12-24": 4,
-  "2026-12-25": 4
+  "2026-12-25": 4,
+  "2026-12-26": 1
  },
- "last_poll": "2026-12-25T20:37:02Z",
- "remaining": 460,
+ "last_poll": "2026-12-26T00:37:08Z",
+ "remaining": 459,
  "alerted": {},
  "snap": {
-  "126f27c71e8130ef87de0d137e833d9b": {
-   "draftkings": {
-    "h2h": {
-     "Buffalo Bills": 1.6,
-     "Denver Broncos": 2.41
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Buffalo Bills": 1.6,
-     "Denver Broncos": 2.4
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Buffalo Bills": 1.57,
-     "Denver Broncos": 2.45
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Buffalo Bills": 1.6,
-     "Denver Broncos": 2.48
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Buffalo Bills": 1.56,
-     "Denver Broncos": 2.45
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Buffalo Bills": 1.54,
-     "Denver Broncos": 2.55
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Buffalo Bills": 1.61,
-     "Denver Broncos": 2.48
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Buffalo Bills": 1.59,
-     "Denver Broncos": 2.45
-    }
-   }
-  },
   "f1af9705dbd2bbe4f1555f080ad06ba2": {
    "draftkings": {
     "h2h": {
-     "Los Angeles Rams": 2.64,
-     "Seattle Seahawks": 1.51
+     "Los Angeles Rams": 2.7,
+     "Seattle Seahawks": 1.49
     }
    },
    "fanduel": {
     "h2h": {
-     "Los Angeles Rams": 2.66,
-     "Seattle Seahawks": 1.51
+     "Los Angeles Rams": 2.76,
+     "Seattle Seahawks": 1.48
     }
    },
    "betmgm": {
     "h2h": {
-     "Los Angeles Rams": 2.65,
-     "Seattle Seahawks": 1.5
+     "Los Angeles Rams": 2.75,
+     "Seattle Seahawks": 1.48
     }
    },
    "betonlineag": {
     "h2h": {
-     "Los Angeles Rams": 2.65,
-     "Seattle Seahawks": 1.53
+     "Los Angeles Rams": 2.79,
+     "Seattle Seahawks": 1.48
     }
    },
    "betrivers": {
@@ -90,23 +41,73 @@
    },
    "hardrockbet": {
     "h2h": {
-     "Los Angeles Rams": 2.7,
-     "Seattle Seahawks": 1.5
+     "Los Angeles Rams": 2.75,
+     "Seattle Seahawks": 1.48
     }
    },
    "pinnacle": {
     "h2h": {
-     "Los Angeles Rams": 2.71,
-     "Seattle Seahawks": 1.52
+     "Los Angeles Rams": 2.78,
+     "Seattle Seahawks": 1.5
     }
    },
    "bovada": {
     "h2h": {
-     "Los Angeles Rams": 2.67,
-     "Seattle Seahawks": 1.51
+     "Los Angeles Rams": 2.72,
+     "Seattle Seahawks": 1.49
+    }
+   }
+  },
+  "ca8982dccb6c3ae01525800317287f02": {
+   "draftkings": {
+    "h2h": {
+     "Cincinnati Bengals": 1.23,
+     "Indianapolis Colts": 4.38
+    }
+   },
+   "fanduel": {
+    "h2h": {
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.3
+    }
+   },
+   "betonlineag": {
+    "h2h": {
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.27
+    }
+   },
+   "betrivers": {
+    "h2h": {
+     "Cincinnati Bengals": 1.26,
+     "Indianapolis Colts": 3.85
+    }
+   },
+   "betmgm": {
+    "h2h": {
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.33
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Cincinnati Bengals": 1.25,
+     "Indianapolis Colts": 4.23
+    }
+   },
+   "hardrockbet": {
+    "h2h": {
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.25
+    }
+   },
+   "bovada": {
+    "h2h": {
+     "Cincinnati Bengals": 1.24,
+     "Indianapolis Colts": 4.15
     }
    }
   }
  },
- "snap_ts": "2026-12-25T20:37:02Z"
+ "snap_ts": "2026-12-26T00:37:08Z"
 }
