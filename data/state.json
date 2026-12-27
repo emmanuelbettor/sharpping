@@ -3,147 +3,47 @@
   "2026-12-24": 4,
   "2026-12-25": 4,
   "2026-12-26": 5,
-  "2026-12-27": 4
+  "2026-12-27": 5
  },
- "last_poll": "2026-12-27T20:05:25Z",
- "remaining": 451,
+ "last_poll": "2026-12-27T23:56:22Z",
+ "remaining": 450,
  "alerted": {},
  "snap": {
-  "29425f5c68826d615277cf9be2b82e00": {
-   "draftkings": {
-    "h2h": {
-     "Las Vegas Raiders": 1.67,
-     "Tennessee Titans": 2.26
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Las Vegas Raiders": 1.68,
-     "Tennessee Titans": 2.26
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Las Vegas Raiders": 1.67,
-     "Tennessee Titans": 2.3
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Las Vegas Raiders": 1.63,
-     "Tennessee Titans": 2.28
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Las Vegas Raiders": 1.67,
-     "Tennessee Titans": 2.25
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Las Vegas Raiders": 1.68,
-     "Tennessee Titans": 2.33
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Las Vegas Raiders": 1.65,
-     "Tennessee Titans": 2.35
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Las Vegas Raiders": 1.67,
-     "Tennessee Titans": 2.3
-    }
-   }
-  },
-  "fc7cce3ae7c73cc7151357829e11b6d5": {
-   "draftkings": {
-    "h2h": {
-     "Kansas City Chiefs": 2.15,
-     "San Francisco 49ers": 1.74
-    }
-   },
-   "fanduel": {
-    "h2h": {
-     "Kansas City Chiefs": 2.24,
-     "San Francisco 49ers": 1.68
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Kansas City Chiefs": 2.09,
-     "San Francisco 49ers": 1.78
-    }
-   },
-   "betrivers": {
-    "h2h": {
-     "Kansas City Chiefs": 2.25,
-     "San Francisco 49ers": 1.65
-    }
-   },
-   "betmgm": {
-    "h2h": {
-     "Kansas City Chiefs": 2.15,
-     "San Francisco 49ers": 1.71
-    }
-   },
-   "hardrockbet": {
-    "h2h": {
-     "Kansas City Chiefs": 2.3,
-     "San Francisco 49ers": 1.67
-    }
-   },
-   "bovada": {
-    "h2h": {
-     "Kansas City Chiefs": 2.17,
-     "San Francisco 49ers": 1.73
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Kansas City Chiefs": 2.2,
-     "San Francisco 49ers": 1.75
-    }
-   }
-  },
   "b1c4ec04c3398a9efa25492000858384": {
    "draftkings": {
     "h2h": {
-     "Dallas Cowboys": 2.5,
-     "Jacksonville Jaguars": 1.56
+     "Dallas Cowboys": 2.46,
+     "Jacksonville Jaguars": 1.58
     }
    },
    "fanduel": {
     "h2h": {
-     "Dallas Cowboys": 2.52,
-     "Jacksonville Jaguars": 1.56
+     "Dallas Cowboys": 2.54,
+     "Jacksonville Jaguars": 1.54
     }
    },
    "betonlineag": {
     "h2h": {
-     "Dallas Cowboys": 2.59,
-     "Jacksonville Jaguars": 1.55
+     "Dallas Cowboys": 2.55,
+     "Jacksonville Jaguars": 1.56
     }
    },
    "betrivers": {
     "h2h": {
-     "Dallas Cowboys": 2.55,
-     "Jacksonville Jaguars": 1.53
+     "Dallas Cowboys": 2.43,
+     "Jacksonville Jaguars": 1.57
     }
    },
    "betmgm": {
     "h2h": {
-     "Dallas Cowboys": 2.55,
+     "Dallas Cowboys": 2.5,
      "Jacksonville Jaguars": 1.54
     }
    },
    "pinnacle": {
     "h2h": {
-     "Dallas Cowboys": 2.59,
-     "Jacksonville Jaguars": 1.56
+     "Dallas Cowboys": 2.52,
+     "Jacksonville Jaguars": 1.59
     }
    },
    "hardrockbet": {
@@ -154,11 +54,11 @@
    },
    "bovada": {
     "h2h": {
-     "Dallas Cowboys": 2.58,
-     "Jacksonville Jaguars": 1.55
+     "Dallas Cowboys": 2.5,
+     "Jacksonville Jaguars": 1.57
     }
    }
   }
  },
- "snap_ts": "2026-12-27T20:05:25Z"
+ "snap_ts": "2026-12-27T23:56:22Z"
 }
