@@ -3,29 +3,23 @@
   "2026-12-25": 4,
   "2026-12-26": 5,
   "2026-12-27": 5,
-  "2026-12-28": 1
+  "2026-12-28": 2
  },
- "last_poll": "2026-12-28T05:42:02Z",
- "remaining": 449,
+ "last_poll": "2026-12-28T14:52:47Z",
+ "remaining": 448,
  "alerted": {},
  "snap": {
   "ca92c191ebf7361ea56f9bbc09a5f51b": {
    "draftkings": {
     "h2h": {
      "Detroit Lions": 1.31,
-     "New York Giants": 3.61
+     "New York Giants": 3.6
     }
    },
    "fanduel": {
     "h2h": {
-     "Detroit Lions": 1.31,
-     "New York Giants": 3.6
-    }
-   },
-   "betonlineag": {
-    "h2h": {
-     "Detroit Lions": 1.33,
-     "New York Giants": 3.49
+     "Detroit Lions": 1.3,
+     "New York Giants": 3.65
     }
    },
    "betrivers": {
@@ -36,29 +30,29 @@
    },
    "betmgm": {
     "h2h": {
-     "Detroit Lions": 1.33,
-     "New York Giants": 3.5
+     "Detroit Lions": 1.31,
+     "New York Giants": 3.6
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Detroit Lions": 1.33,
-     "New York Giants": 3.4
+     "Detroit Lions": 1.31,
+     "New York Giants": 3.5
     }
    },
    "pinnacle": {
     "h2h": {
      "Detroit Lions": 1.34,
-     "New York Giants": 3.46
+     "New York Giants": 3.52
     }
    },
    "bovada": {
     "h2h": {
-     "Detroit Lions": 1.34,
-     "New York Giants": 3.45
+     "Detroit Lions": 1.33,
+     "New York Giants": 3.5
     }
    }
   }
  },
- "snap_ts": "2026-12-28T05:42:02Z"
+ "snap_ts": "2026-12-28T14:52:47Z"
 }
