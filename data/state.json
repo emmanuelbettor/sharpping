@@ -1,64 +1,64 @@
 {
  "calls": {
-  "2026-12-24": 4,
   "2026-12-25": 4,
   "2026-12-26": 5,
-  "2026-12-27": 5
+  "2026-12-27": 5,
+  "2026-12-28": 1
  },
- "last_poll": "2026-12-27T23:56:22Z",
- "remaining": 450,
+ "last_poll": "2026-12-28T05:42:02Z",
+ "remaining": 449,
  "alerted": {},
  "snap": {
-  "b1c4ec04c3398a9efa25492000858384": {
+  "ca92c191ebf7361ea56f9bbc09a5f51b": {
    "draftkings": {
     "h2h": {
-     "Dallas Cowboys": 2.46,
-     "Jacksonville Jaguars": 1.58
+     "Detroit Lions": 1.31,
+     "New York Giants": 3.61
     }
    },
    "fanduel": {
     "h2h": {
-     "Dallas Cowboys": 2.54,
-     "Jacksonville Jaguars": 1.54
+     "Detroit Lions": 1.31,
+     "New York Giants": 3.6
     }
    },
    "betonlineag": {
     "h2h": {
-     "Dallas Cowboys": 2.55,
-     "Jacksonville Jaguars": 1.56
+     "Detroit Lions": 1.33,
+     "New York Giants": 3.49
     }
    },
    "betrivers": {
     "h2h": {
-     "Dallas Cowboys": 2.43,
-     "Jacksonville Jaguars": 1.57
+     "Detroit Lions": 1.32,
+     "New York Giants": 3.4
     }
    },
    "betmgm": {
     "h2h": {
-     "Dallas Cowboys": 2.5,
-     "Jacksonville Jaguars": 1.54
-    }
-   },
-   "pinnacle": {
-    "h2h": {
-     "Dallas Cowboys": 2.52,
-     "Jacksonville Jaguars": 1.59
+     "Detroit Lions": 1.33,
+     "New York Giants": 3.5
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Dallas Cowboys": 2.6,
-     "Jacksonville Jaguars": 1.53
+     "Detroit Lions": 1.33,
+     "New York Giants": 3.4
+    }
+   },
+   "pinnacle": {
+    "h2h": {
+     "Detroit Lions": 1.34,
+     "New York Giants": 3.46
     }
    },
    "bovada": {
     "h2h": {
-     "Dallas Cowboys": 2.5,
-     "Jacksonville Jaguars": 1.57
+     "Detroit Lions": 1.34,
+     "New York Giants": 3.45
     }
    }
   }
  },
- "snap_ts": "2026-12-27T23:56:22Z"
+ "snap_ts": "2026-12-28T05:42:02Z"
 }
