@@ -2,16 +2,16 @@
  "calls": {
   "2026-12-28": 2,
   "2026-12-29": 1,
-  "2026-12-31": 1
+  "2026-12-31": 2
  },
- "last_poll": "2026-12-31T03:34:26Z",
- "remaining": 446,
+ "last_poll": "2026-12-31T11:37:04Z",
+ "remaining": 445,
  "alerted": {},
  "snap": {
   "be268ce293cf4fad1c0c867a3ca4c257": {
    "draftkings": {
     "h2h": {
-     "Baltimore Ravens": 5.43,
+     "Baltimore Ravens": 5.35,
      "Cincinnati Bengals": 1.17
     }
    },
@@ -59,5 +59,5 @@
    }
   }
  },
- "snap_ts": "2026-12-31T03:34:26Z"
+ "snap_ts": "2026-12-31T11:37:04Z"
 }
