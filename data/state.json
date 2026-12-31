@@ -1,63 +1,63 @@
 {
  "calls": {
-  "2026-12-27": 5,
   "2026-12-28": 2,
-  "2026-12-29": 1
+  "2026-12-29": 1,
+  "2026-12-31": 1
  },
- "last_poll": "2026-12-29T00:06:36Z",
- "remaining": 447,
+ "last_poll": "2026-12-31T03:34:26Z",
+ "remaining": 446,
  "alerted": {},
  "snap": {
-  "ca92c191ebf7361ea56f9bbc09a5f51b": {
+  "be268ce293cf4fad1c0c867a3ca4c257": {
    "draftkings": {
     "h2h": {
-     "Detroit Lions": 1.29,
-     "New York Giants": 3.76
+     "Baltimore Ravens": 5.43,
+     "Cincinnati Bengals": 1.17
     }
    },
    "fanduel": {
     "h2h": {
-     "Detroit Lions": 1.3,
-     "New York Giants": 3.7
+     "Baltimore Ravens": 6.3,
+     "Cincinnati Bengals": 1.13
     }
    },
    "betonlineag": {
     "h2h": {
-     "Detroit Lions": 1.31,
-     "New York Giants": 3.63
+     "Baltimore Ravens": 5.34,
+     "Cincinnati Bengals": 1.17
     }
    },
    "betrivers": {
     "h2h": {
-     "Detroit Lions": 1.3,
-     "New York Giants": 3.55
+     "Baltimore Ravens": 5.3,
+     "Cincinnati Bengals": 1.16
     }
    },
    "betmgm": {
     "h2h": {
-     "Detroit Lions": 1.29,
-     "New York Giants": 3.8
+     "Baltimore Ravens": 5.75,
+     "Cincinnati Bengals": 1.16
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Detroit Lions": 1.29,
-     "New York Giants": 3.6
+     "Baltimore Ravens": 5.5,
+     "Cincinnati Bengals": 1.15
     }
    },
    "pinnacle": {
     "h2h": {
-     "Detroit Lions": 1.32,
-     "New York Giants": 3.67
+     "Baltimore Ravens": 5.21,
+     "Cincinnati Bengals": 1.18
     }
    },
    "bovada": {
     "h2h": {
-     "Detroit Lions": 1.31,
-     "New York Giants": 3.6
+     "Baltimore Ravens": 5.35,
+     "Cincinnati Bengals": 1.17
     }
    }
   }
  },
- "snap_ts": "2026-12-29T00:06:36Z"
+ "snap_ts": "2026-12-31T03:34:26Z"
 }
