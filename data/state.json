@@ -2,62 +2,62 @@
  "calls": {
   "2026-12-29": 1,
   "2026-12-31": 3,
-  "2027-01-01": 1
+  "2027-01-01": 2
  },
- "last_poll": "2027-01-01T00:38:07Z",
- "remaining": 499,
+ "last_poll": "2027-01-01T22:15:57Z",
+ "remaining": 498,
  "alerted": {},
  "snap": {
-  "be268ce293cf4fad1c0c867a3ca4c257": {
+  "c96a3e9e40569b4ed5a546dff131c61d": {
    "draftkings": {
     "h2h": {
-     "Baltimore Ravens": 5.44,
-     "Cincinnati Bengals": 1.17
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.54
     }
    },
    "fanduel": {
     "h2h": {
-     "Baltimore Ravens": 6.0,
-     "Cincinnati Bengals": 1.14
+     "Jacksonville Jaguars": 1.33,
+     "Washington Commanders": 3.45
     }
    },
    "betonlineag": {
     "h2h": {
-     "Baltimore Ravens": 5.15,
-     "Cincinnati Bengals": 1.18
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.52
     }
    },
    "betrivers": {
     "h2h": {
-     "Baltimore Ravens": 5.5,
-     "Cincinnati Bengals": 1.15
+     "Jacksonville Jaguars": 1.34,
+     "Washington Commanders": 3.3
     }
    },
    "betmgm": {
     "h2h": {
-     "Baltimore Ravens": 5.5,
-     "Cincinnati Bengals": 1.16
+     "Jacksonville Jaguars": 1.33,
+     "Washington Commanders": 3.5
     }
    },
    "hardrockbet": {
     "h2h": {
-     "Baltimore Ravens": 5.5,
-     "Cincinnati Bengals": 1.15
+     "Jacksonville Jaguars": 1.31,
+     "Washington Commanders": 3.5
     }
    },
    "pinnacle": {
     "h2h": {
-     "Baltimore Ravens": 5.05,
-     "Cincinnati Bengals": 1.2
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.57
     }
    },
    "bovada": {
     "h2h": {
-     "Baltimore Ravens": 5.1,
-     "Cincinnati Bengals": 1.18
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.55
     }
    }
   }
  },
- "snap_ts": "2027-01-01T00:38:07Z"
+ "snap_ts": "2027-01-01T22:15:57Z"
 }
