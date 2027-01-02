@@ -2,23 +2,23 @@
  "calls": {
   "2026-12-31": 3,
   "2027-01-01": 2,
-  "2027-01-02": 1
+  "2027-01-02": 2
  },
- "last_poll": "2027-01-02T02:49:39Z",
- "remaining": 497,
+ "last_poll": "2027-01-02T09:58:46Z",
+ "remaining": 496,
  "alerted": {},
  "snap": {
   "c96a3e9e40569b4ed5a546dff131c61d": {
    "draftkings": {
     "h2h": {
      "Jacksonville Jaguars": 1.32,
-     "Washington Commanders": 3.56
+     "Washington Commanders": 3.51
     }
    },
    "fanduel": {
     "h2h": {
-     "Jacksonville Jaguars": 1.33,
-     "Washington Commanders": 3.45
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.5
     }
    },
    "betonlineag": {
@@ -29,8 +29,8 @@
    },
    "betrivers": {
     "h2h": {
-     "Jacksonville Jaguars": 1.35,
-     "Washington Commanders": 3.25
+     "Jacksonville Jaguars": 1.32,
+     "Washington Commanders": 3.45
     }
    },
    "betmgm": {
@@ -67,8 +67,8 @@
    },
    "fanduel": {
     "h2h": {
-     "Kansas City Chiefs": 1.25,
-     "Los Angeles Chargers": 4.2
+     "Kansas City Chiefs": 1.23,
+     "Los Angeles Chargers": 4.4
     }
    },
    "betonlineag": {
@@ -86,7 +86,7 @@
    "betmgm": {
     "h2h": {
      "Kansas City Chiefs": 1.27,
-     "Los Angeles Chargers": 4.0
+     "Los Angeles Chargers": 4.1
     }
    },
    "pinnacle": {
@@ -97,8 +97,8 @@
    },
    "hardrockbet": {
     "h2h": {
-     "Kansas City Chiefs": 1.25,
-     "Los Angeles Chargers": 4.0
+     "Kansas City Chiefs": 1.24,
+     "Los Angeles Chargers": 4.25
     }
    },
    "bovada": {
@@ -109,5 +109,5 @@
    }
   }
  },
- "snap_ts": "2027-01-02T02:49:39Z"
+ "snap_ts": "2027-01-02T09:58:46Z"
 }
